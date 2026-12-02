@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logic Foundry — Interactive Digital Logic & Circuit Laboratory</title>
+    <meta name="description" content="Interactive digital logic and circuit building laboratory — from binary fundamentals and logic gates to adders, memory, and CPU architecture." />
+    <meta property="og:title" content="Logic Foundry — Interactive Digital Logic & Circuit Laboratory" />
+    <meta property="og:description" content="Learn digital electronics from absolute zero. Build real logic circuits, analyze truth tables, and explore adders, flip-flops, and a 4-bit ALU." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f172a'/%3E%3Cpath d='M8 8h7a8 8 0 0 1 0 16H8V8z' fill='none' stroke='%2338bdf8' stroke-width='2.4'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <header class="topbar" role="banner">
+        <a href="#curriculum" id="brand-link" class="brand-wordmark">Logic Foundry</a>
+        <nav class="topbar-nav" aria-label="Primary navigation">
+          <button type="button" class="nav-link is-active" data-view="curriculum">Curriculum</button>
+          <button type="button" class="nav-link" data-view="sandbox">Circuit Lab</button>
+          <button type="button" class="nav-link" data-view="workbenches">Workbenches</button>
+          <button type="button" class="nav-link" data-view="challenges">Challenges</button>
+        </nav>
+        <div class="topbar-actions">
+          <button type="button" id="btn-open-storage" class="btn-primary">Save &amp; Export</button>
+        </div>
+      </header>
+
+      <main id="main-viewport" class="main-viewport" tabindex="-1"></main>
+
+      <div id="modal-root" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-panel">
+          <div class="modal-header">
+            <h2 id="modal-title" class="modal-title">Workspace Storage</h2>
+            <button type="button" id="modal-close" class="btn-ghost" aria-label="Close dialog">Close</button>
+          </div>
+          <div id="modal-body" class="modal-body"></div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

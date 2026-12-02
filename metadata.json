@@ -1,0 +1,6 @@
+{
+  "name": "Logic Foundry",
+  "description": "Interactive digital logic and circuit building laboratory — from binary fundamentals to building your own ALU and CPU architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
